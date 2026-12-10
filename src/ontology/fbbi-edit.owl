@@ -691,6 +691,7 @@ Declaration(Class(<http://purl.obolibrary.org/obo/FBbi_00100033>))
 Declaration(Class(<http://purl.obolibrary.org/obo/FBbi_00100034>))
 Declaration(Class(<http://purl.obolibrary.org/obo/FBbi_00100035>))
 Declaration(Class(<http://purl.obolibrary.org/obo/FBbi_00100036>))
+Declaration(Class(<http://purl.obolibrary.org/obo/FBbi_00100037>))
 Declaration(Class(<http://purl.obolibrary.org/obo/FBbi_00120000>))
 Declaration(Class(<http://purl.obolibrary.org/obo/FBbi_root_00000000>))
 Declaration(ObjectProperty(<http://purl.obolibrary.org/obo/FBbi_00000346>))
@@ -6839,6 +6840,18 @@ AnnotationAssertion(<http://www.geneontology.org/formats/oboInOwl#hasExactSynony
 AnnotationAssertion(<http://www.geneontology.org/formats/oboInOwl#hasNarrowSynonym> <http://purl.obolibrary.org/obo/FBbi_00100036> "SHG/THG microscopy")
 AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/FBbi_00100036> "harmonic generation microscopy")
 SubClassOf(<http://purl.obolibrary.org/obo/FBbi_00100036> <http://purl.obolibrary.org/obo/FBbi_00100033>)
+
+# Class: <http://purl.obolibrary.org/obo/FBbi_00100037> (simulated micrograph)
+
+AnnotationAssertion(Annotation(<http://www.geneontology.org/formats/oboInOwl#hasDbXref> "doi:10.1038/s41592-018-0216-7") Annotation(<http://www.geneontology.org/formats/oboInOwl#hasDbXref> "doi:10.1109/TMI.2007.896925") <http://purl.obolibrary.org/obo/IAO_0000115> <http://purl.obolibrary.org/obo/FBbi_00100037> "An imaging method in which images resembling those produced by a microscope are generated computationally, by applying a numerical model of the microscope's image formation (for example illumination, point spread function, sampling and detector noise) to a defined virtual specimen, rather than by recording an image of a real specimen.")
+AnnotationAssertion(<http://purl.org/dc/terms/contributor> <http://purl.obolibrary.org/obo/FBbi_00100037> <https://orcid.org/0009-0002-8197-4538>)
+AnnotationAssertion(<http://purl.org/dc/terms/date> <http://purl.obolibrary.org/obo/FBbi_00100037> "2026-12-10T15:29:23Z"^^xsd:dateTime)
+AnnotationAssertion(<http://www.geneontology.org/formats/oboInOwl#hasExactSynonym> <http://purl.obolibrary.org/obo/FBbi_00100037> "microscopy image simulation")
+AnnotationAssertion(<http://www.geneontology.org/formats/oboInOwl#hasExactSynonym> <http://purl.obolibrary.org/obo/FBbi_00100037> "simulated microscopy")
+AnnotationAssertion(<http://www.geneontology.org/formats/oboInOwl#hasRelatedSynonym> <http://purl.obolibrary.org/obo/FBbi_00100037> "in silico microscopy")
+AnnotationAssertion(<http://www.geneontology.org/formats/oboInOwl#hasRelatedSynonym> <http://purl.obolibrary.org/obo/FBbi_00100037> "synthetic microscopy image generation")
+AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/FBbi_00100037> "simulated micrograph"@en)
+SubClassOf(<http://purl.obolibrary.org/obo/FBbi_00100037> <http://purl.obolibrary.org/obo/FBbi_00000222>)
 
 # Class: <http://purl.obolibrary.org/obo/FBbi_00120000> (magnetic resonance imaging)
 
