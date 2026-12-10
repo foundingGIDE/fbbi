@@ -693,6 +693,8 @@ Declaration(Class(<http://purl.obolibrary.org/obo/FBbi_00100035>))
 Declaration(Class(<http://purl.obolibrary.org/obo/FBbi_00100036>))
 Declaration(Class(<http://purl.obolibrary.org/obo/FBbi_00100037>))
 Declaration(Class(<http://purl.obolibrary.org/obo/FBbi_00100038>))
+Declaration(Class(<http://purl.obolibrary.org/obo/FBbi_00100039>))
+Declaration(Class(<http://purl.obolibrary.org/obo/FBbi_00100040>))
 Declaration(Class(<http://purl.obolibrary.org/obo/FBbi_00120000>))
 Declaration(Class(<http://purl.obolibrary.org/obo/FBbi_root_00000000>))
 Declaration(ObjectProperty(<http://purl.obolibrary.org/obo/FBbi_00000346>))
@@ -6868,6 +6870,27 @@ AnnotationAssertion(<http://www.geneontology.org/formats/oboInOwl#hasBroadSynony
 AnnotationAssertion(<http://www.geneontology.org/formats/oboInOwl#hasExactSynonym> <http://purl.obolibrary.org/obo/FBbi_00100038> "Raman effect")
 AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/FBbi_00100038> "Raman scattering"@en)
 SubClassOf(<http://purl.obolibrary.org/obo/FBbi_00100038> <http://purl.obolibrary.org/obo/FBbi_00000589>)
+
+# Class: <http://purl.obolibrary.org/obo/FBbi_00100039> (Brillouin scattering)
+
+AnnotationAssertion(Annotation(<http://www.geneontology.org/formats/oboInOwl#hasDbXref> "doi:10.1038/s41566-025-01681-6") Annotation(<http://www.geneontology.org/formats/oboInOwl#hasDbXref> "doi:10.1051/anphys/192209170088") <http://purl.obolibrary.org/obo/IAO_0000115> <http://purl.obolibrary.org/obo/FBbi_00100039> "Inelastic scattering of photons by thermally driven acoustic phonons (density fluctuations) in a material, producing a frequency shift in the GHz range. Typically the frequency shift, linewidth and amplitude of the scattered light is measured and provides information about the viscoelastic properties of the material.")
+AnnotationAssertion(<http://purl.org/dc/terms/contributor> <http://purl.obolibrary.org/obo/FBbi_00100039> <https://orcid.org/0000-0001-9084-0641>)
+AnnotationAssertion(<http://purl.org/dc/terms/date> <http://purl.obolibrary.org/obo/FBbi_00100039> "2026-12-10T17:11:45Z"^^xsd:dateTime)
+AnnotationAssertion(Annotation(<http://www.geneontology.org/formats/oboInOwl#hasSynonymType> <http://purl.obolibrary.org/obo/OMO_0003000>) <http://www.geneontology.org/formats/oboInOwl#hasExactSynonym> <http://purl.obolibrary.org/obo/FBbi_00100039> "BLS")
+AnnotationAssertion(<http://www.geneontology.org/formats/oboInOwl#hasExactSynonym> <http://purl.obolibrary.org/obo/FBbi_00100039> "Brillouin light scattering")
+AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/FBbi_00100039> "Brillouin scattering"@en)
+SubClassOf(<http://purl.obolibrary.org/obo/FBbi_00100039> <http://purl.obolibrary.org/obo/FBbi_00000589>)
+
+# Class: <http://purl.obolibrary.org/obo/FBbi_00100040> (Brillouin microscopy)
+
+AnnotationAssertion(Annotation(<http://www.geneontology.org/formats/oboInOwl#hasDbXref> "doi:10.1038/s41592-019-0543-3") Annotation(<http://www.geneontology.org/formats/oboInOwl#hasDbXref> "doi:10.1038/s43586-023-00286-z") <http://purl.obolibrary.org/obo/IAO_0000115> <http://purl.obolibrary.org/obo/FBbi_00100040> "A label-free light microscopy method in which the spectrum of Brillouin-scattered light is measured at each voxel of the sample.")
+AnnotationAssertion(<http://purl.org/dc/terms/contributor> <http://purl.obolibrary.org/obo/FBbi_00100040> <https://orcid.org/0000-0001-9084-0641>)
+AnnotationAssertion(<http://purl.org/dc/terms/date> <http://purl.obolibrary.org/obo/FBbi_00100040> "2026-12-10T17:14:45Z"^^xsd:dateTime)
+AnnotationAssertion(Annotation(<http://www.geneontology.org/formats/oboInOwl#hasSynonymType> <http://purl.obolibrary.org/obo/OMO_0003000>) <http://www.geneontology.org/formats/oboInOwl#hasExactSynonym> <http://purl.obolibrary.org/obo/FBbi_00100040> "BLS microscopy")
+AnnotationAssertion(<http://www.geneontology.org/formats/oboInOwl#hasExactSynonym> <http://purl.obolibrary.org/obo/FBbi_00100040> "Brillouin imaging")
+AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/FBbi_00100040> "Brillouin microscopy"@en)
+SubClassOf(<http://purl.obolibrary.org/obo/FBbi_00100040> <http://purl.obolibrary.org/obo/FBbi_00000345>)
+SubClassOf(<http://purl.obolibrary.org/obo/FBbi_00100040> ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/FBbi_00000346> <http://purl.obolibrary.org/obo/FBbi_00100039>))
 
 # Class: <http://purl.obolibrary.org/obo/FBbi_00120000> (magnetic resonance imaging)
 
