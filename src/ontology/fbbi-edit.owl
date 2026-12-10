@@ -692,6 +692,7 @@ Declaration(Class(<http://purl.obolibrary.org/obo/FBbi_00100034>))
 Declaration(Class(<http://purl.obolibrary.org/obo/FBbi_00100035>))
 Declaration(Class(<http://purl.obolibrary.org/obo/FBbi_00100036>))
 Declaration(Class(<http://purl.obolibrary.org/obo/FBbi_00100037>))
+Declaration(Class(<http://purl.obolibrary.org/obo/FBbi_00100038>))
 Declaration(Class(<http://purl.obolibrary.org/obo/FBbi_00120000>))
 Declaration(Class(<http://purl.obolibrary.org/obo/FBbi_root_00000000>))
 Declaration(ObjectProperty(<http://purl.obolibrary.org/obo/FBbi_00000346>))
@@ -3815,7 +3816,7 @@ AnnotationAssertion(<http://www.geneontology.org/formats/oboInOwl#id> <http://pu
 AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/FBbi_00000370> "coherent Raman anti-Stokes microscopy")
 SubClassOf(<http://purl.obolibrary.org/obo/FBbi_00000370> <http://purl.obolibrary.org/obo/FBbi_00100033>)
 SubClassOf(<http://purl.obolibrary.org/obo/FBbi_00000370> ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/FBbi_00000346> <http://purl.obolibrary.org/obo/FBbi_00000319>))
-SubClassOf(<http://purl.obolibrary.org/obo/FBbi_00000370> ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/FBbi_00000346> <http://purl.obolibrary.org/obo/FBbi_00000589>))
+SubClassOf(<http://purl.obolibrary.org/obo/FBbi_00000370> ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/FBbi_00000346> <http://purl.obolibrary.org/obo/FBbi_00100038>))
 
 # Class: <http://purl.obolibrary.org/obo/FBbi_00000371> (OCT)
 
@@ -6049,17 +6050,16 @@ AnnotationAssertion(<http://www.geneontology.org/formats/oboInOwl#id> <http://pu
 AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/FBbi_00000588> "inelastic scattering of electrons")
 SubClassOf(<http://purl.obolibrary.org/obo/FBbi_00000588> <http://purl.obolibrary.org/obo/FBbi_00000309>)
 
-# Class: <http://purl.obolibrary.org/obo/FBbi_00000589> (Raman scattering)
+# Class: <http://purl.obolibrary.org/obo/FBbi_00000589> (inelastic scattering of photons)
 
-AnnotationAssertion(Annotation(<http://www.geneontology.org/formats/oboInOwl#hasDbXref> "doi:10.1002/0470845767") <http://purl.obolibrary.org/obo/IAO_0000115> <http://purl.obolibrary.org/obo/FBbi_00000589> "The inelastic scattering of photons caused by interaction with matter.")
+AnnotationAssertion(<http://purl.obolibrary.org/obo/IAO_0000115> <http://purl.obolibrary.org/obo/FBbi_00000589> "The inelastic scattering of photons caused by interaction with matter.")
 AnnotationAssertion(<http://purl.org/dc/terms/contributor> <http://purl.obolibrary.org/obo/FBbi_00000589> <https://orcid.org/0000-0002-6095-8718>)
 AnnotationAssertion(<http://www.geneontology.org/formats/oboInOwl#created_by> <http://purl.obolibrary.org/obo/FBbi_00000589> "jm")
 AnnotationAssertion(<http://www.geneontology.org/formats/oboInOwl#creation_date> <http://purl.obolibrary.org/obo/FBbi_00000589> "2010-09-03T08:43:42Z")
-AnnotationAssertion(<http://www.geneontology.org/formats/oboInOwl#hasExactSynonym> <http://purl.obolibrary.org/obo/FBbi_00000589> "Raman effect")
-AnnotationAssertion(<http://www.geneontology.org/formats/oboInOwl#hasExactSynonym> <http://purl.obolibrary.org/obo/FBbi_00000589> "inelastic scattering of photons")
+AnnotationAssertion(<http://www.geneontology.org/formats/oboInOwl#hasNarrowSynonym> <http://purl.obolibrary.org/obo/FBbi_00000589> "Raman effect")
 AnnotationAssertion(<http://www.geneontology.org/formats/oboInOwl#hasOBONamespace> <http://purl.obolibrary.org/obo/FBbi_00000589> "image")
 AnnotationAssertion(<http://www.geneontology.org/formats/oboInOwl#id> <http://purl.obolibrary.org/obo/FBbi_00000589> "FBbi:00000589")
-AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/FBbi_00000589> "Raman scattering")
+AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/FBbi_00000589> "inelastic scattering of photons")
 SubClassOf(<http://purl.obolibrary.org/obo/FBbi_00000589> <http://purl.obolibrary.org/obo/FBbi_00000309>)
 
 # Class: <http://purl.obolibrary.org/obo/FBbi_00000590> (source of contrast)
@@ -6858,6 +6858,16 @@ AnnotationAssertion(<http://www.geneontology.org/formats/oboInOwl#hasRelatedSyno
 AnnotationAssertion(<http://www.geneontology.org/formats/oboInOwl#hasRelatedSynonym> <http://purl.obolibrary.org/obo/FBbi_00100037> "synthetic microscopy image generation")
 AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/FBbi_00100037> "simulated micrograph"@en)
 SubClassOf(<http://purl.obolibrary.org/obo/FBbi_00100037> <http://purl.obolibrary.org/obo/FBbi_00000222>)
+
+# Class: <http://purl.obolibrary.org/obo/FBbi_00100038> (Raman scattering)
+
+AnnotationAssertion(Annotation(<http://www.geneontology.org/formats/oboInOwl#hasDbXref> "doi:doi:10.1002/0470845767") <http://purl.obolibrary.org/obo/IAO_0000115> <http://purl.obolibrary.org/obo/FBbi_00100038> "Inelastic scattering of photons by optical phonons (high-frequency molecular vibrations or crystal lattice vibrations) in a material, producing a wavenumber shift in the hundreds to thousands cm^-1 range.")
+AnnotationAssertion(<http://purl.org/dc/terms/contributor> <http://purl.obolibrary.org/obo/FBbi_00100038> <https://orcid.org/0000-0001-9084-0641>)
+AnnotationAssertion(<http://purl.org/dc/terms/date> <http://purl.obolibrary.org/obo/FBbi_00100038> "2026-12-10T16:29:35Z"^^xsd:dateTime)
+AnnotationAssertion(<http://www.geneontology.org/formats/oboInOwl#hasBroadSynonym> <http://purl.obolibrary.org/obo/FBbi_00100038> "inelastic scattering of photons")
+AnnotationAssertion(<http://www.geneontology.org/formats/oboInOwl#hasExactSynonym> <http://purl.obolibrary.org/obo/FBbi_00100038> "Raman effect")
+AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/FBbi_00100038> "Raman scattering"@en)
+SubClassOf(<http://purl.obolibrary.org/obo/FBbi_00100038> <http://purl.obolibrary.org/obo/FBbi_00000589>)
 
 # Class: <http://purl.obolibrary.org/obo/FBbi_00120000> (magnetic resonance imaging)
 
