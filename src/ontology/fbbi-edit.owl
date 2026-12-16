@@ -872,7 +872,7 @@ SubClassOf(<http://purl.obolibrary.org/obo/FBbi_00000012> <http://purl.obolibrar
 # Class: <http://purl.obolibrary.org/obo/FBbi_00000013> (cryofixed tissue)
 
 AnnotationAssertion(Annotation(<http://www.geneontology.org/formats/oboInOwl#hasDbXref> <doi:10.1016/S0091-679X(06)79001-X>) <http://purl.obolibrary.org/obo/IAO_0000115> <http://purl.obolibrary.org/obo/FBbi_00000013> "A fixation method in which cells or tissues are immobilized by rapid cooling to cryogenic temperature. When cooling is fast enough, or is done at high pressure, water vitrifies instead of forming ice crystals.")
-AnnotationAssertion(<http://www.geneontology.org/formats/oboInOwl#hasExactSynonym> <http://purl.obolibrary.org/obo/FBbi_00000013> "cyrofixation")
+AnnotationAssertion(<http://www.geneontology.org/formats/oboInOwl#hasExactSynonym> <http://purl.obolibrary.org/obo/FBbi_00000013> "cryofixation")
 AnnotationAssertion(<http://www.geneontology.org/formats/oboInOwl#hasOBONamespace> <http://purl.obolibrary.org/obo/FBbi_00000013> "image")
 AnnotationAssertion(<http://www.geneontology.org/formats/oboInOwl#id> <http://purl.obolibrary.org/obo/FBbi_00000013> "FBbi:00000013")
 AnnotationAssertion(rdfs:comment <http://purl.obolibrary.org/obo/FBbi_00000013> "The resulting frozen specimen can be imaged directly or processed further, for example by freeze fracture, freeze substitution or freeze-drying.")
@@ -6912,6 +6912,7 @@ AnnotationAssertion(<http://purl.org/dc/terms/contributor> <http://purl.obolibra
 AnnotationAssertion(<http://purl.org/dc/terms/contributor> <http://purl.obolibrary.org/obo/FBbi_00120004> <https://orcid.org/0009-0007-4223-1439>)
 AnnotationAssertion(<http://purl.org/dc/terms/date> <http://purl.obolibrary.org/obo/FBbi_00120004> "2026-12-15T14:30:00Z")
 AnnotationAssertion(Annotation(<http://www.geneontology.org/formats/oboInOwl#hasSynonymType> <http://purl.obolibrary.org/obo/OMO_0003000>) <http://www.geneontology.org/formats/oboInOwl#hasExactSynonym> <http://purl.obolibrary.org/obo/FBbi_00120004> "VOL CT")
+AnnotationAssertion(rdfs:comment <http://purl.obolibrary.org/obo/FBbi_00120004> "")
 AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/FBbi_00120004> "ball-and-stick chromatin tracing"@en)
 SubClassOf(<http://purl.obolibrary.org/obo/FBbi_00120004> <http://purl.obolibrary.org/obo/FBbi_00120003>)
 
