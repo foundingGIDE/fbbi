@@ -1,3 +1,5 @@
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25288287.svg)](https://doi.org/10.5281/zenodo.25288287)
+
 # Biological Imaging Methods Ontology
 
 The Biological Imaging Methods Ontology (FBbi) is an ontology for the description of sample preparation,
@@ -65,3 +67,8 @@ related to the ontology.
 
 ## Acknowledgements
 This ontology is maintained using the [Ontology Development Kit](https://github.com/INCATools/ontology-development-kit).
+
+## Citing FBbi
+Please cite FBbi as follows:
+
+> Goutte-Gattat, D., Osumi-Sutherland, D. & Wong, W. (2026). Biological Imaging Methods Ontology (v2026-06-25). Zenodo. https://doi.org/10.5281/zenodo.25288288
