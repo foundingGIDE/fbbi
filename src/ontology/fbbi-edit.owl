@@ -871,7 +871,7 @@ SubClassOf(<http://purl.obolibrary.org/obo/FBbi_00000012> <http://purl.obolibrar
 
 # Class: <http://purl.obolibrary.org/obo/FBbi_00000013> (cryofixed tissue)
 
-AnnotationAssertion(Annotation(<http://www.geneontology.org/formats/oboInOwl#hasDbXref> <doi:10.1016/S0091-679X(06)79001-X>) <http://purl.obolibrary.org/obo/IAO_0000115> <http://purl.obolibrary.org/obo/FBbi_00000013> "A fixation method in which cells or tissues are immobilized by rapid cooling to cryogenic temperature. When cooling is fast enough, or is done at high pressure, water vitrifies instead of forming ice crystals.")
+AnnotationAssertion(Annotation(<http://www.geneontology.org/formats/oboInOwl#hasDbXref> "doi:10.1016/S0091-679X(06)79001-X") <http://purl.obolibrary.org/obo/IAO_0000115> <http://purl.obolibrary.org/obo/FBbi_00000013> "A fixation method in which cells or tissues are immobilized by rapid cooling to cryogenic temperature. When cooling is fast enough, or is done at high pressure, water vitrifies instead of forming ice crystals.")
 AnnotationAssertion(<http://www.geneontology.org/formats/oboInOwl#hasExactSynonym> <http://purl.obolibrary.org/obo/FBbi_00000013> "cryofixation")
 AnnotationAssertion(<http://www.geneontology.org/formats/oboInOwl#hasOBONamespace> <http://purl.obolibrary.org/obo/FBbi_00000013> "image")
 AnnotationAssertion(<http://www.geneontology.org/formats/oboInOwl#id> <http://purl.obolibrary.org/obo/FBbi_00000013> "FBbi:00000013")
@@ -6868,7 +6868,7 @@ SubClassOf(<http://purl.obolibrary.org/obo/FBbi_00120000> <http://purl.obolibrar
 
 # Class: <http://purl.obolibrary.org/obo/FBbi_00120001> (fluorescence in situ hybridization)
 
-AnnotationAssertion(Annotation(<http://www.geneontology.org/formats/oboInOwl#hasDbXref> <https://en.wikipedia.org/wiki/Fluorescence_in_situ_hybridization>) <http://purl.obolibrary.org/obo/IAO_0000115> <http://purl.obolibrary.org/obo/FBbi_00120001> "A Fluorescence microscopy technique in which specific DNA and RNA target sequences are visualized in individual cells or whole tissues using fluorescently labeled oligonucleotide-based probes.")
+AnnotationAssertion(Annotation(<http://www.geneontology.org/formats/oboInOwl#hasDbXref> "https://en.wikipedia.org/wiki/Fluorescence_in_situ_hybridization") <http://purl.obolibrary.org/obo/IAO_0000115> <http://purl.obolibrary.org/obo/FBbi_00120001> "A Fluorescence microscopy technique in which specific DNA and RNA target sequences are visualized in individual cells or whole tissues using fluorescently labeled oligonucleotide-based probes.")
 AnnotationAssertion(<http://purl.org/dc/terms/contributor> <http://purl.obolibrary.org/obo/FBbi_00120001> <https://orcid.org/0000-0002-0745-6022>)
 AnnotationAssertion(<http://purl.org/dc/terms/contributor> <http://purl.obolibrary.org/obo/FBbi_00120001> <https://orcid.org/0000-0002-1069-1816>)
 AnnotationAssertion(<http://purl.org/dc/terms/contributor> <http://purl.obolibrary.org/obo/FBbi_00120001> <https://orcid.org/0000-0002-7473-6227>)
