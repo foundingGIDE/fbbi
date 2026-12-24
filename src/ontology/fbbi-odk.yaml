@@ -1,14 +1,22 @@
-github_org: foundingGIDE
-git_main_branch: master
 id: fbbi
-documentation:
-  documentation_system: mkdocs
+title: Biological imaging methods ontology
+uribase: http://purl.obolibrary.org/obo
 namespaces:
   - http://purl.obolibrary.org/obo/FBbi_
-robot_plugins:
+github_org: foundingGIDE
+repo: fbbi
+git_main_branch: master
+documentation:
+  documentation_system: mkdocs
+robot:
   plugins:
     - name: odk
       mirror_from: https://github.com/INCATools/odk-robot-plugin/releases/download/odk-robot-plugin-0.3.3/odk.jar
+  reasoner: ELK
+  report:
+    fail_on: ERROR
+workflows:
+  - qc
 import_group:
   use_base_merging: true
   slme_individuals: exclude
@@ -16,17 +24,7 @@ import_group:
   - id: ro
   - id: omo
   - id: iao
-components:
-  products:
-  - filename: orcidio.owl
-robot:
-  reasoner: ELK
-repo: fbbi
-report_fail_on: ERROR
-title: Biological imaging methods ontology
-uribase: http://purl.obolibrary.org/obo
-workflows:
-  - qc
+  - id: orcidio
 use_mappings: true
 sssom_mappingset_group:
   release_mappings: true
