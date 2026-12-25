@@ -12,7 +12,7 @@
 
 
 # Fingerprint of the configuration file when this Makefile was last generated
-CONFIG_HASH               = c9db804153852ab61b39292bcb4664b6381f836bcbc7577ef64ac5490de36c96
+CONFIG_HASH               = e99e05db610343a1a8d40c360b2fb110a3f878bae396f24c98de7736c2f68fe6
 
 # ----------------------------------------
 # Common variables
@@ -650,12 +650,17 @@ show_release_assets:
 # Publication
 # ----------------------------------------
 
+GHVERSION = v$(VERSION)
+
 .PHONY: public_release
 public_release:
-	@echo "ERROR: No release management system configured (or system unsupported)."
-	@echo "       Fix your configuration or override this target with a custom"
-	@echo "       public release workflow in fbbi.Makefile."
-	@false
+	@echo "Pushing public release $(GHVERSION) to GitHub..."
+	@echo "Assets to be pushed:"
+	@ls -alt $(RELEASED_ASSETS)
+	@gh release create $(GHVERSION) \
+	                   --title "$(VERSION) Release" \
+	                   --generate-notes \
+	                   $(RELEASED_ASSETS)
 
 
 # ----------------------------------------

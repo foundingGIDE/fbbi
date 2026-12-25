@@ -6,6 +6,7 @@ namespaces:
 github_org: foundingGIDE
 repo: fbbi
 git_main_branch: master
+public_release: github
 documentation:
   documentation_system: mkdocs
 robot:
