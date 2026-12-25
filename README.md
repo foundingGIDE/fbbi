@@ -71,4 +71,5 @@ This ontology is maintained using the [Ontology Development Kit](https://github.
 ## Citing FBbi
 Please cite FBbi as follows:
 
-> Goutte-Gattat, D., Osumi-Sutherland, D. & Wong, W. (2026). Biological Imaging Methods Ontology (v2026-06-25). Zenodo. https://doi.org/10.5281/zenodo.25288288
+> Goutte-Gattat, D., Osumi-Sutherland, D. & Wong, W. (2026). Biological Imaging Methods Ontology (v2026-12-25). Zenodo. https://doi.org/10.5281/zenodo.25632928
+
